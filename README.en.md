@@ -11,6 +11,8 @@ Patches a [Twellie](https://github.com/nkatchik/smarttv-twitch) (lightweight Twi
 
 ## Usage
 
+**Download:** [latest release](https://github.com/glime32/twellie-rapide/releases/latest), ready to use.
+
 ```sh
 python3 tools/fabriquer.py Twellie.wgt -o construit/Twellie-opti.wgt
 python3 tools/essais.py construit/Twellie-opti.wgt

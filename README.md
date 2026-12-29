@@ -11,6 +11,8 @@ Patche un paquet `.wgt` de [Twellie](https://github.com/nkatchik/smarttv-twitch)
 
 ## Utilisation
 
+**Télécharger :** [dernière version](https://github.com/glime32/twellie-rapide/releases/latest), prêt à servir.
+
 ```sh
 python3 tools/fabriquer.py Twellie.wgt -o construit/Twellie-opti.wgt
 python3 tools/essais.py construit/Twellie-opti.wgt
